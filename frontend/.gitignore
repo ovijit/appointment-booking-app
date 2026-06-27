@@ -1,0 +1,5 @@
+node_modules
+.env
+booking.db
+dist
+.DS_Store
